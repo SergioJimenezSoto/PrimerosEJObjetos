@@ -1,0 +1,20 @@
+<?php
+//Ejemplo uni-dimensional asociativo.
+        //Array donde se muestran las mejores marcas del año de un saltador de longitud.
+        //Cada posición del array corresponde a una año.
+        //Obtén el año donde hace la mejor marca, la marca de ese año. Saca también la media de todos los años
+
+        $anyos = ['2010'=>7.57, '2011'=>7.34, '2012'=>8.03, '2013'=>7.97]; //array de marcas por año
+      
+        $max=0;
+        $mejoryear="";
+
+        foreach ($anyos as $key=>$value){
+            if ($value>$max){
+                $max=$value;
+                $mejoryear=$key;
+            }
+        }
+        echo "la mejor marca es" . $max . "y el mejor año es" . $mejoryear;
+        
+        ?>

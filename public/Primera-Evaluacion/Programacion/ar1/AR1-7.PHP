@@ -1,0 +1,10 @@
+<?php
+$NUM1=19;
+$NUM2=8;
+$NUM3=20;
+$NUM4=11;
+$NUM5=2;
+$PRODUCTO=$NUM1*$NUM2*$NUM3*$NUM4*$NUM5;
+$MedGeo=pow($PRODUCTO,1/5);
+echo$MedGeo;
+?>

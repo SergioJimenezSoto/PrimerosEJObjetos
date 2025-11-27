@@ -1,0 +1,6 @@
+<?php
+$PRECIO=100;
+$DESCUENTO=0.15;
+$PAGO=$PRECIO*(1-$DESCUENTO);
+echo$PAGO;
+?>
